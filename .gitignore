@@ -1,2 +1,6 @@
 .env
 *.env
+postgres/data/
+__pycache__
+*.pyc 
+stackenv/
